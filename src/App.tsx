@@ -18,7 +18,7 @@ import { Footer } from './components/Footer';
 import { ServicePriceListModal } from './components/ServicePriceListModal';
 import { ShowreelModal } from './components/ShowreelModal';
 import { MobileDevicePreviewModal } from './components/MobileDevicePreviewModal';
-import { MessageSquare, Calendar, Sparkles } from 'lucide-react';
+import { MessageSquare, Calendar } from 'lucide-react';
 
 export default function App() {
   const [isPriceListOpen, setIsPriceListOpen] = useState(false);

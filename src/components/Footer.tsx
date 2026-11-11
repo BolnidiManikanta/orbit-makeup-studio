@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Heart, Sparkles } from 'lucide-react';
+import { ArrowUp, Heart, MapPin } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
             </p>
 
             <div className="text-xs text-[#9E8276] flex items-center gap-2">
-              <Sparkles className="w-3.5 h-3.5 text-[#D8B49B]" />
+              <MapPin className="w-3.5 h-3.5 text-[#D8B49B]" />
               <span>Pune · Mumbai · Destination Weddings Worldwide</span>
             </div>
           </div>

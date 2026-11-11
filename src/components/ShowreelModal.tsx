@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Play, Pause, Volume2, VolumeX, Sparkles, Check } from 'lucide-react';
+import { X, Play, Pause, Volume2, VolumeX, Calendar, Check } from 'lucide-react';
 
 interface ShowreelModalProps {
   isOpen: boolean;
@@ -161,7 +161,7 @@ export const ShowreelModal: React.FC<ShowreelModalProps> = ({
 
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-[#E8DACF]">
             <div className="flex items-center gap-2 text-xs text-[#7A5B52]">
-              <Sparkles className="w-4 h-4 text-[#8A5A4D]" />
+              <Calendar className="w-4 h-4 text-[#8A5A4D]" />
               <span>Available for 2026-2027 Wedding Bookings</span>
             </div>
 

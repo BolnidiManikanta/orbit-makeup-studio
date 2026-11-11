@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Check, Sparkles, ArrowRight, ShieldCheck, Heart } from 'lucide-react';
+import { X, Check, ArrowRight, ShieldCheck, Heart } from 'lucide-react';
 import { DETAILED_PACKAGES, SERVICES } from '../data/makeupData';
 
 interface ServicePriceListModalProps {
@@ -41,7 +41,7 @@ export const ServicePriceListModal: React.FC<ServicePriceListModalProps> = ({
         {/* Modal Header */}
         <div className="text-center max-w-xl mx-auto space-y-2 mb-8">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EFE2D6] text-[11px] font-semibold text-[#5A3833] uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5" />
+            <ShieldCheck className="w-3.5 h-3.5" />
             <span>Transparent Investment Guide</span>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif-luxury font-medium text-[#251513]">

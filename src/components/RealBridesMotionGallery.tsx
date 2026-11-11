@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { REAL_BRIDES_MARQUEE } from '../data/makeupData';
-import { ArrowUpRight, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Heart } from 'lucide-react';
 
 interface RealBridesMotionGalleryProps {
   onSelectBrideLook: (lookTitle: string) => void;
@@ -25,7 +25,7 @@ export const RealBridesMotionGallery: React.FC<RealBridesMotionGalleryProps> = (
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4 relative z-10">
         <div>
           <div className="flex items-center gap-1.5 text-xs font-semibold tracking-[0.25em] text-[#7A5B52] uppercase mb-1">
-            <Sparkles className="w-3.5 h-3.5 text-[#A06C5D]" />
+            <Heart className="w-3.5 h-3.5 text-[#A06C5D] fill-[#A06C5D]/20" />
             <span>Real Brides In Motion</span>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif-luxury text-[#251513]">

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, Sparkles, Heart, Award, Gem, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, Heart, Award, Gem, CheckCircle2 } from 'lucide-react';
 import { motion } from 'motion/react';
 import { FloatingPetals } from './FloatingPetals';
 

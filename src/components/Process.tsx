@@ -1,5 +1,5 @@
 import React from 'react';
-import { MessageCircleHeart, Palette, Sparkles, CheckCheck } from 'lucide-react';
+import { MessageCircleHeart, Palette, Crown, CheckCheck } from 'lucide-react';
 import { PROCESS_STEPS } from '../data/makeupData';
 import { motion } from 'motion/react';
 
@@ -7,7 +7,7 @@ export const Process: React.FC = () => {
   const icons = [
     <MessageCircleHeart key="1" className="w-6 h-6 text-[#4A2D26]" />,
     <Palette key="2" className="w-6 h-6 text-[#4A2D26]" />,
-    <Sparkles key="3" className="w-6 h-6 text-[#4A2D26]" />,
+    <Crown key="3" className="w-6 h-6 text-[#4A2D26]" />,
     <CheckCheck key="4" className="w-6 h-6 text-[#4A2D26]" />,
   ];
 

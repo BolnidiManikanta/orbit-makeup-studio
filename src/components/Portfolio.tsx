@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, X, Sparkles, MapPin } from 'lucide-react';
+import { ArrowUpRight, X, MapPin } from 'lucide-react';
 import { PORTFOLIO_ITEMS } from '../data/makeupData';
 import { PortfolioItem } from '../types';
 import { motion, AnimatePresence } from 'motion/react';
